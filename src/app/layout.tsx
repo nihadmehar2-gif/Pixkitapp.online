@@ -74,10 +74,10 @@ export const metadata: Metadata = {
   // Publisher site-verification tag — emitted into <head> on every page
   // as <meta name="..." content="..."> (verification tags are public):
   // - google-adsense-account: AdSense site ownership (account
-  //   ca-pub-4279894620173730) — pairs with the ads.txt authorization line
+  //   ca-pub-8515722808565593) — pairs with the ads.txt authorization line
   //   and the AdSense loader below.
   other: {
-    "google-adsense-account": "ca-pub-4279894620173730",
+    "google-adsense-account": "ca-pub-8515722808565593",
   },
 };
 
@@ -172,7 +172,7 @@ export default function RootLayout({
           )}
           {/**
             Google AdSense account loader — the official "Get code" snippet
-            from the AdSense account (ca-pub-4279894620173730), rendered as
+            from the AdSense account (ca-pub-8515722808565593), rendered as
             a plain <script defer> so it stays in the server-rendered HTML —
             the raw HTML a verification crawler fetches contains it — while
             the defer attribute guarantees it EXECUTES only after the whole
@@ -189,7 +189,7 @@ export default function RootLayout({
           {!IS_PREVIEW && (
             <script
               defer
-              src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4279894620173730"
+              src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8515722808565593"
               crossOrigin="anonymous"
             />
           )}
